@@ -1,29 +1,22 @@
-# Snake
+# trembl-gg
+
+Делаю инструменты для Minecraft и Windows. В текущих проектах использую Rust, Java, JavaScript и x86‑64 Assembly.
+
+I build tools for Minecraft and Windows. Here are the best places to start.
+
+## Minecraft
+
+- [Unique Launcher](https://github.com/trembl-gg/Unique_Launcher) — лаунчер для Windows с интеграцией Modrinth. Нативная оболочка на Rust и WebView2, часть игрового бэкенда пока на Node.js.
+- [ProAuth](https://github.com/trembl-gg/PROAUTH) — плагин для авторизации игроков на Minecraft-серверах с двухфакторной аутентификацией через Telegram.
+
+## Windows и эксперименты
+
+- [AsmLucentTB](https://github.com/trembl-gg/AsmLucentTB) — утилита для прозрачной панели задач Windows на x86‑64 Assembly (FASM).
+- [Game of Life](https://github.com/trembl-gg/Game_0f_Life) — интерактивная учебная симуляция игры «Жизнь» Конвея.
+
+## Активность
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Trembelling/Trembelling/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Trembelling/Trembelling/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Trembelling/Trembelling/output/github-contribution-grid-snake.svg">
-</picture>      
-
-
-# 💫 About Me:
-🔭 I’m currently working on dnevnik
-
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/discord.gg/q655m6Ew) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=flat&logo=Raspberry-Pi) ![Tampermonkey](https://img.shields.io/badge/tampermonkey-%2300485B.svg?style=flat&logo=tampermonkey&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Trembelling&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Trembelling&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Trembelling&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Trembelling&theme=outrun&no-frame=false&no-bg=true&margin-w=4)
-
----
-[![](https://visitcount.itsvg.in/api?id=Trembelling&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trembl-gg/trembl-gg/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Анимация календаря активности GitHub" src="https://raw.githubusercontent.com/trembl-gg/trembl-gg/output/github-contribution-grid-snake.svg">
+</picture>
